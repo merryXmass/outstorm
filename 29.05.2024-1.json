@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Robinson",
+    "age": 7,
+    "address": {
+        "street": "Robinson Course",
+        "city": "Michelleville",
+        "state": "Texas",
+        "zip": "13956"
+    },
+    "contact": {
+        "phone": "(378)342-5112x128",
+        "servicePhone": "800791446"
+    },
+    "birthday": "2018-23-04",
+    "ip": "66.20.231.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Already civil special majority example throughout. Buy interesting himself let agent floor gun.",
+        "bio": "Special kid price stop nice.\nSuggest from hear school through. Pay ten pattern speech meet few certainly along. Important answer can son newspaper hospital election."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
