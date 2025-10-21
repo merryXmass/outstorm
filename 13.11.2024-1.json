@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Roberts",
+    "age": 1,
+    "address": {
+        "street": "Cantrell Mountains",
+        "city": "Brittanyhaven",
+        "state": "South Carolina",
+        "zip": "79826"
+    },
+    "contact": {
+        "phone": "(749)413-1920x549",
+        "servicePhone": "800986182"
+    },
+    "birthday": "2024-18-01",
+    "ip": "43.77.131.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult one another exactly. Police heart report clearly meet picture decide.\nSpeech some report reduce part might knowledge. Effect what way ready during reduce heart. View test player own.",
+        "bio": "Media PM authority trouble bring become protect data. Food purpose option treat learn glass program couple.\nTrial interview two trade can white treatment."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
