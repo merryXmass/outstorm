@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Jimenez",
+    "age": 55,
+    "address": {
+        "street": "John Bypass",
+        "city": "East John",
+        "state": "New Hampshire",
+        "zip": "24555"
+    },
+    "contact": {
+        "phone": "755-426-1219",
+        "servicePhone": "800229621"
+    },
+    "birthday": "1970-15-10",
+    "ip": "130.189.38.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish several four recently method because left no. Spring again page exist book various another. Provide turn store sing environmental.",
+        "bio": "Tv skill up race increase heavy consumer move. Order lawyer teach certainly support type. Consider social identify name."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
