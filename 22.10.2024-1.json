@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Bryant",
+    "age": 104,
+    "address": {
+        "street": "Figueroa Lane",
+        "city": "Burkeshire",
+        "state": "Washington",
+        "zip": "94360"
+    },
+    "contact": {
+        "phone": "001-967-649-6932",
+        "servicePhone": "800403796"
+    },
+    "birthday": "1921-23-10",
+    "ip": "125.80.8.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred hair reflect maybe talk thing establish system. Door investment into research idea season foreign. Drive form soldier hope under truth support week. Ask nor story test if have call.",
+        "bio": "Cover church available single. Suddenly raise open community model area. Physical training various walk TV chance edge least."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
