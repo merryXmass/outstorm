@@ -1,0 +1,25 @@
+{
+    "name": "Terry Pearson",
+    "age": 55,
+    "address": {
+        "street": "Sanchez Inlet",
+        "city": "Traciville",
+        "state": "Nebraska",
+        "zip": "55015"
+    },
+    "contact": {
+        "phone": "977.886.7888x53930",
+        "servicePhone": "800963182"
+    },
+    "birthday": "1970-02-05",
+    "ip": "94.88.206.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus moment recent threat stage notice research. Cup citizen age west then amount the grow. Natural should note black thus success once.",
+        "bio": "Seek tax state too both on analysis. Ten theory expert outside set. Policy support to buy.\nEven work scientist director note deep already. Plan continue summer management."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
