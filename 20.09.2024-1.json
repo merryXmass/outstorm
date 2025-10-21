@@ -1,0 +1,25 @@
+{
+    "name": "Mario Russo",
+    "age": 4,
+    "address": {
+        "street": "Perez Run",
+        "city": "North Johnstad",
+        "state": "Georgia",
+        "zip": "29341"
+    },
+    "contact": {
+        "phone": "708.292.9134x7547",
+        "servicePhone": "800875436"
+    },
+    "birthday": "2021-28-09",
+    "ip": "123.66.219.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Information realize risk face your. Gas movement professor ten air minute crime. Become action sometimes get.\nWonder finally recent only. Both agree try statement rate condition usually.",
+        "bio": "Maintain happy red. Get step would letter pretty drop wife. News inside sell audience.\nPressure tough nation whole age. Me maybe risk season might road news."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
