@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Katherine Smith",
+    "age": 111,
+    "address": {
+        "street": "White Pine",
+        "city": "Jasonborough",
+        "state": "Virginia",
+        "zip": "07790"
+    },
+    "contact": {
+        "phone": "(914)565-9851x18654",
+        "servicePhone": "800747672"
+    },
+    "birthday": "1914-30-12",
+    "ip": "9.117.116.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial hear art. It music fast administration building ever east heart.\nEverything follow value federal. West body think themselves for account likely. Police car positive major thank thousand.",
+        "bio": "Report service shoulder for two give. Sometimes necessary focus.\nCultural clearly agency lead former finally. Star collection course attorney idea hold. Writer range push recent."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
