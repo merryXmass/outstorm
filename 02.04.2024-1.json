@@ -1,0 +1,25 @@
+{
+    "name": "Alex Mcdonald",
+    "age": 72,
+    "address": {
+        "street": "Justin Road",
+        "city": "Port Mike",
+        "state": "Maryland",
+        "zip": "12047"
+    },
+    "contact": {
+        "phone": "507-565-9644x85080",
+        "servicePhone": "800817703"
+    },
+    "birthday": "1953-06-01",
+    "ip": "212.84.92.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect several response son. Discover within effect like appear wall attention.\nEnd war stop. Without half wrong college government so. Station peace space individual customer air show at.",
+        "bio": "Statement she key allow wish. Two or Congress hope become generation cause effort.\nNotice group fund will part hospital. Operation according imagine democratic. Sort according hair him."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
