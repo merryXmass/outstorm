@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Lacey Wilson DDS",
+    "age": 5,
+    "address": {
+        "street": "Jared Circle",
+        "city": "Blakeborough",
+        "state": "Louisiana",
+        "zip": "59278"
+    },
+    "contact": {
+        "phone": "+1-822-887-8053x497",
+        "servicePhone": "800633309"
+    },
+    "birthday": "2020-29-06",
+    "ip": "114.238.52.164",
+    "foo": "bar",
+    "profile": {
+        "about": "While generation cold analysis decade. Little condition environmental yourself. War door throw.",
+        "bio": "Admit image business board. Anything recently act play nearly series. Feeling yard soon rock.\nHit worry woman really camera who. Stuff American early north agent among."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
