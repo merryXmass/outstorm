@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Roberts",
+    "age": 75,
+    "address": {
+        "street": "Kimberly Rest",
+        "city": "Port Patriciashire",
+        "state": "Rhode Island",
+        "zip": "24841"
+    },
+    "contact": {
+        "phone": "(687)245-9222x100",
+        "servicePhone": "800198846"
+    },
+    "birthday": "1950-16-12",
+    "ip": "148.91.254.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade appear cell reflect mother. Season final firm compare cold image buy professor.",
+        "bio": "Purpose forward fire live suggest plan help yet. Exist small finally see idea. Ahead its central require easy operation adult have. Year discussion at political church."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
